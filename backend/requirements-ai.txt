@@ -14,7 +14,7 @@
 # torch is the CPU build — fine for an Intel/AMD laptop with no GPU. If you have
 # an NVIDIA GPU, install the CUDA build of torch instead for a big speed-up
 # (see https://pytorch.org/get-started/locally/).
-sentence-transformers==2.7.0
+sentence-transformers==5.6.0
 torch==2.13.0
 
 # Local face recognition (detect + cluster people) — ArcFace via ONNX Runtime,
